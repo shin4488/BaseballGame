@@ -1,4 +1,4 @@
-FROM nginx
+FROM nginx:1.30.7
 
 # nginxの公式イメージはDebian系のため、apt-getを使う。ビルド中は確認に答えられないため、-yを付ける
 RUN apt-get update && \
