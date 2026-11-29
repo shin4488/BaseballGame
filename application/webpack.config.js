@@ -24,9 +24,8 @@ module.exports = (env, argv) => {
       rules: [
         {
           test: /\.js$/,
-          exclude: {
-            and: [/node_modules/, /dist/, /publish/, /1.0.*/],
-          },
+          // 依存パッケージは配布された構文のままバンドルする。対象ブラウザが対応していない構文を含む依存を使うときは、その依存を変換の対象に加える
+          exclude: /node_modules/,
           use: {
             loader: 'babel-loader',
             options: {
