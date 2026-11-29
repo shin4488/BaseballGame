@@ -4,13 +4,7 @@ const prettierRecommended = require('eslint-plugin-prettier/recommended');
 
 module.exports = [
   {
-    ignores: [
-      'dist/**',
-      'publish/**',
-      '.test-browser/**',
-      'node_modules/**',
-      '1.0.*/**',
-    ],
+    ignores: ['dist/**', 'publish/**', '.test-browser/**', 'node_modules/**'],
   },
   js.configs.recommended,
   prettierRecommended,
