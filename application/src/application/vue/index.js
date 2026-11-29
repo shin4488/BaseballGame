@@ -271,6 +271,8 @@ export const createVueInstance = () => {
         }
       },
       onClickHit() {
+        // スイングの途中は受け付けない。重ねて始めると、複数のタイマーが同じ角度を進めて速く振れ、構えに戻った後にもう一度振る
+        if (this.batRotateDegree !== 0) return;
         // 徐々にバットを振る
         this.batRotateDegree = -this.ratRotateDegreeSpeed;
         batFrames.push({ time: Date.now(), degree: this.batRotateDegree });

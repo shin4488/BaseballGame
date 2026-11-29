@@ -390,6 +390,29 @@ test('判定と判定の間にバットがボールを通り過ぎても、打�
   assert.equal(f.app.point, 4);
   assert.equal(f.app.strikeCount, 0);
 });
+test('スイングの途中に「打つ」を押しても、振る速さは変わらず、構えに戻った後に振り直さない', async () => {
+  const f = fixture();
+  f.app.batRotateDegree = 0;
+  f.app.onClickHit();
+  await f.advance(25);
+  assert.equal(f.app.batRotateDegree, -30);
+  f.app.onClickHit();
+  assert.equal(f.app.batRotateDegree, -30, '押した時点の角度のまま');
+  await f.advance(10);
+  assert.equal(f.app.batRotateDegree, -40, '10msごとに10度ずつのまま');
+  await f.advance(50);
+  assert.equal(f.app.batRotateDegree, -90);
+  await f.advance(10);
+  assert.equal(
+    f.app.batRotateDegree,
+    0,
+    '90度まで振った次の描き替えで構えに戻る',
+  );
+  await f.advance(100);
+  assert.equal(f.app.batRotateDegree, 0, '構えに戻った後は振らない');
+  f.app.onClickHit();
+  assert.equal(f.app.batRotateDegree, -10, '構えに戻った後は、もう一度振れる');
+});
 test('前回の判定は-80度、今回は0度に戻っていても、間に描いた-90度のバットに触れれば打ち返す', async () => {
   // グリップの62px右のボールは、-80度のバットにはグリップより9.4px以上下で、水平のバットにはグリップの20px上から触れる。
   // 1球目を投げ始めてから120msの判定ではグリップの25px上、150msの判定では12px上にある。
