@@ -164,6 +164,19 @@ test('ビルド後にもゲームの入口・画像・スタイルが配信さ�
   assert.match(html, /style\/index\.css/);
 });
 
+// CDNのファイルが書き換えられたときにブラウザが読み込まないよう、内容のハッシュを照合させる。
+test('CDNから読み込むスクリプトとスタイルシートは、すべてハッシュの照合を指定する', () => {
+  const html = fs.readFileSync('publish/index.html', 'utf8');
+  const tags = html.match(
+    /<(?:script|link)\b[^>]*\b(?:src|href)=["']?https?:\/\/[^>]*>/g,
+  );
+  assert.ok(tags?.length > 0, 'CDN references must exist');
+  for (const tag of tags) {
+    assert.match(tag, /\bintegrity=["']?sha384-[A-Za-z0-9+/]{64}["'\s>]/, tag);
+    assert.match(tag, /\bcrossorigin=["']?anonymous["'\s>]/, tag);
+  }
+});
+
 // 画像は加工せず配信する。存在確認だけでは文字コード変換による破損を検出できない。
 test('配信する全画像とfaviconは元ファイルのバイナリを保持する', () => {
   for (const file of fs.readdirSync('src/image', { recursive: true })) {
