@@ -323,6 +323,7 @@ function screen({
   loginUserId = null,
   firestore,
   confirm,
+  alert,
 } = {}) {
   const { createVueInstance } = load(
     'src/application/vue/index.js',
@@ -354,6 +355,7 @@ function screen({
         document: { documentElement: { clientWidth: 390, clientHeight: 844 } },
         addEventListener: () => {},
         confirm,
+        alert,
       },
       Vue: function (options) {
         return options;
@@ -867,6 +869,43 @@ test('自分の記録は、確認でOKを選んだときだけ削除してラン
   answer = true;
   await app.onClickRecordDeleteButton(own);
   await flush();
+  assert.deepEqual(Object.keys(d.data('loginUsers')), ['user-2']);
+  assert.deepEqual(shownIds(app, 'history'), ['user-2']);
+  assert.deepEqual(shownIds(app, 'thisWeek'), ['user-2']);
+});
+test('記録の削除に失敗したら、失敗を知らせて記録とランキングの表示を残し、もう一度削除できる', async () => {
+  const d = database({
+    loginUsers: {
+      'user-1': record('user-1', 8),
+      'user-2': record('user-2', 3),
+    },
+  });
+  const alerts = [];
+  const { app } = screen({
+    firestore: d,
+    loginUserId: 'user-1',
+    confirm: () => true,
+    alert: (message) => alerts.push(message),
+  });
+  await app.initializeTopMenuData();
+  const own = app.rankings.history.dataList.find((row) => row.isLoginUser);
+  d.state.offline = true;
+  await app.onClickRecordDeleteButton(own);
+  await flush();
+  assert.equal(alerts.length, 1);
+  assert.match(alerts[0], /削除できませんでした/);
+  assert.deepEqual(Object.keys(d.data('loginUsers')).sort(), [
+    'user-1',
+    'user-2',
+  ]);
+  for (const key of ['history', 'thisWeek']) {
+    assert.deepEqual(shownIds(app, key), ['user-1', 'user-2']);
+    assert.equal(app.rankings[key].error, '');
+  }
+  d.state.offline = false;
+  await app.onClickRecordDeleteButton(own);
+  await flush();
+  assert.equal(alerts.length, 1);
   assert.deepEqual(Object.keys(d.data('loginUsers')), ['user-2']);
   assert.deepEqual(shownIds(app, 'history'), ['user-2']);
   assert.deepEqual(shownIds(app, 'thisWeek'), ['user-2']);

@@ -257,9 +257,16 @@ export const createVueInstance = () => {
           `記録を削除しますか。\n得点：${recordItem.point}\nプレイ日：${recordItem.playDate}`,
         );
         if (shouldDelete) {
-          await FireStoreExtention.loginUserStore.deleteRanking(
-            recordItem.playerId,
-          );
+          try {
+            await FireStoreExtention.loginUserStore.deleteRanking(
+              recordItem.playerId,
+            );
+          } catch {
+            window.alert(
+              '削除できませんでした。通信状態を確認して、もう一度お試しください。',
+            );
+            return;
+          }
           this.initializeTopMenuData();
         }
       },
