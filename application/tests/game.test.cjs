@@ -215,6 +215,38 @@ test('Open Graphの画像は本番のドメインの絶対URLで、配信する�
   assert.ok(fs.statSync(`publish${url.pathname}`).size > 0, url.pathname);
 });
 
+// 指定した属性（property・name）がkeyに一致するmetaタグの、contentの値をすべて返す。
+function getMetaContents(html, attribute, key) {
+  const target = new RegExp(`\\b${attribute}=["']?${key}(?:["'\\s>])`);
+  return html
+    .match(/<meta\b[^>]*>/g)
+    .filter((meta) => target.test(meta))
+    .map((meta) => meta.match(/\bcontent=(?:"([^"]*)"|'([^']*)'|([^\s>]+))/))
+    .map((content) => content?.[1] ?? content?.[2] ?? content?.[3]);
+}
+
+// Open Graphは、og:title・og:type・og:image・og:urlをすべてのページで必須としている。
+test('Open Graphの必須のタグは1つずつあり、題名はページの題名、種類はwebsite、URLは本番のトップページを指す', () => {
+  const html = fs.readFileSync('publish/index.html', 'utf8');
+  const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+  assert.ok(title, 'title must exist');
+  assert.deepEqual(getMetaContents(html, 'property', 'og:title'), [title]);
+  assert.deepEqual(getMetaContents(html, 'property', 'og:type'), ['website']);
+  assert.deepEqual(getMetaContents(html, 'property', 'og:url'), [
+    'https://baseballgames.jp.net/',
+  ]);
+  assert.equal(getMetaContents(html, 'property', 'og:image').length, 1);
+});
+
+test('Open Graphの説明は、ページの説明と同じ文言にする', () => {
+  const html = fs.readFileSync('publish/index.html', 'utf8');
+  const [description] = getMetaContents(html, 'name', 'description');
+  assert.ok(description, 'description must exist');
+  assert.deepEqual(getMetaContents(html, 'property', 'og:description'), [
+    description,
+  ]);
+});
+
 test('配信HTMLはJS・CSSの内容に一致するキャッシュ識別子を参照する', () => {
   const { createHash } = require('node:crypto');
   const html = fs.readFileSync('publish/index.html', 'utf8');
