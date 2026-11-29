@@ -188,6 +188,20 @@ test('配信する全画像とfaviconは元ファイルのバイナリを保持�
   assert.match(iconLink, /\bhref=["']?\.\/image\/favicon\.png(?:["'\s>])/);
 });
 
+// Open GraphのURLの値は、http・httpsで始まる絶対URLに限られる。
+test('Open Graphの画像は本番のドメインの絶対URLで、配信する画像を指す', () => {
+  const html = fs.readFileSync('publish/index.html', 'utf8');
+  const meta = html.match(
+    /<meta\b[^>]*\bproperty=["']?og:image(?:["'\s>])[^>]*>/,
+  )?.[0];
+  assert.ok(meta, 'og:image must exist');
+  const content = meta.match(/\bcontent=["']?([^"'\s>]+)/)?.[1];
+  assert.ok(URL.canParse(content), 'og:image must be an absolute URL');
+  const url = new URL(content);
+  assert.equal(url.origin, 'https://baseballgames.jp.net');
+  assert.ok(fs.statSync(`publish${url.pathname}`).size > 0, url.pathname);
+});
+
 test('配信HTMLはJS・CSSの内容に一致するキャッシュ識別子を参照する', () => {
   const { createHash } = require('node:crypto');
   const html = fs.readFileSync('publish/index.html', 'utf8');
