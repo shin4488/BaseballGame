@@ -17,6 +17,11 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    # nginxは安定版の系列を使う。マイナー版の更新は開発版（mainline）への切り替えになるため、手動で行う
+    ignore:
+      - dependency-name: nginx
+        update-types:
+          - version-update:semver-minor
     groups:
       docker:
         patterns:
