@@ -828,26 +828,26 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
-"@firebase/ai@3.1.0":
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/@firebase/ai/-/ai-3.1.0.tgz#8d21ef31670a2b449b03c07bdde6e5308689a895"
-  integrity sha512-bgdItvyUeuD9ww8Zj5s+6/v1SGtf+IqrvJqgf6gjhBckpnN0sCd73L/ns7jUcKboH44vU6J7o8unRHGaPofLFg==
+"@firebase/ai@3.2.0":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@firebase/ai/-/ai-3.2.0.tgz#5a8cd8609688de3e6d79c6bcb09d8b2072267392"
+  integrity sha512-PPLVFRpyHi0Iow5a8BO8s1QI94tBKGQyL9jUG/Z+m/nrtdwyKLM1F+rTh00CI+MFsMw6gjf87ca8Q6FKwKFQJg==
   dependencies:
-    "@firebase/app-check-interop-types" "0.3.5"
-    "@firebase/component" "0.7.5"
+    "@firebase/app-check-interop-types" "0.3.6"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/analytics-compat@0.2.32":
-  version "0.2.32"
-  resolved "https://registry.yarnpkg.com/@firebase/analytics-compat/-/analytics-compat-0.2.32.tgz#a23355ea3158204b84a84cc00a7ff4b62f88641e"
-  integrity sha512-3Urb/02AtniecozlPWfWH2r4qI9uAV0MSpvkFRPV7u8ooxgwSEqRCkT1X18Kbqbh0Ue1svAmKNOVb1sf/25P1A==
+"@firebase/analytics-compat@0.2.33":
+  version "0.2.33"
+  resolved "https://registry.yarnpkg.com/@firebase/analytics-compat/-/analytics-compat-0.2.33.tgz#add32648a0fe666973861b643b5a237a29493201"
+  integrity sha512-gixGR0fDBH+PA7D4iPqhQvGhx5EflyPXpAwyQNeOhhyh3GHa5YpDYY/s2In7l0OqWkBDZnkCbnckL6kqHyZnSg==
   dependencies:
-    "@firebase/analytics" "0.10.26"
+    "@firebase/analytics" "0.10.27"
     "@firebase/analytics-types" "0.8.5"
-    "@firebase/component" "0.7.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/component" "0.7.6"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/analytics-types@0.8.5":
@@ -855,58 +855,58 @@
   resolved "https://registry.yarnpkg.com/@firebase/analytics-types/-/analytics-types-0.8.5.tgz#52717f737bc42323868176d5d5908cff3a9f1222"
   integrity sha512-kdnooE7Bis2jEnsqcerRwn/UQpH5D3uvHpku7OdUM9TJN3omlu6iYtbyAQ6XkAJRgJtO0aNf9OOkW8J6D59oCA==
 
-"@firebase/analytics@0.10.26":
-  version "0.10.26"
-  resolved "https://registry.yarnpkg.com/@firebase/analytics/-/analytics-0.10.26.tgz#66ff1bde768913089a5f4574b56b837db5cbbfb1"
-  integrity sha512-YHAOFUowOicn3LIc1j/xmHQV/a8avT+lZTs1gs0l87CXbiG7JOosKZiYct9nKIlpwZl+9xb9sUiw0oXl2YKTUw==
+"@firebase/analytics@0.10.27":
+  version "0.10.27"
+  resolved "https://registry.yarnpkg.com/@firebase/analytics/-/analytics-0.10.27.tgz#a7c49ccd3573f4ea9d0139b17e54b07733c593ba"
+  integrity sha512-RTglABwfhWoa6smZiDgjioDi5G+D7QfGU6/PMaU8BdFt6VeRMETpdJK2VluKeZwdQBU1WWgWlGWEpZHV2I369Q==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/installations" "0.6.24"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/app-check-compat@0.4.8":
-  version "0.4.8"
-  resolved "https://registry.yarnpkg.com/@firebase/app-check-compat/-/app-check-compat-0.4.8.tgz#f0fea9ad79367f5d44d9ba5129697f8f82d28e6a"
-  integrity sha512-MOXN506KNI0xbiK68zkMX8jJPpe1aie0+AIId5zRZ0SEiyLSGBUrjNxgNz5OhlZ15Gh2xafl52BQlf0xtv4HvA==
+"@firebase/app-check-compat@0.5.0":
+  version "0.5.0"
+  resolved "https://registry.yarnpkg.com/@firebase/app-check-compat/-/app-check-compat-0.5.0.tgz#fbfe0343baf520c3091d8c913d47eff3248d5d94"
+  integrity sha512-OxIuBqn9FOMvxKlbCsi3zsW6XQWi5MlAPWRz/OYKur+fh89G+jXpDzj2EOtFVBJEIQolL2PnF9QrzPurjGDq/g==
   dependencies:
-    "@firebase/app-check" "0.13.2"
-    "@firebase/app-check-types" "0.5.5"
-    "@firebase/component" "0.7.5"
+    "@firebase/app-check" "0.14.0"
+    "@firebase/app-check-types" "0.6.0"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/app-check-interop-types@0.3.5":
-  version "0.3.5"
-  resolved "https://registry.yarnpkg.com/@firebase/app-check-interop-types/-/app-check-interop-types-0.3.5.tgz#b017c5181c8a890c8b8b97981279777c7cabddd2"
-  integrity sha512-qId34pVZ2CXTmtu4ofW5leiI93DvnOvIcr/5GT7MZPw5WXAi6nZoU+g9cNRgl7K90UJSbK0cXxten4meYMPyZg==
+"@firebase/app-check-interop-types@0.3.6":
+  version "0.3.6"
+  resolved "https://registry.yarnpkg.com/@firebase/app-check-interop-types/-/app-check-interop-types-0.3.6.tgz#290afe20ae0c31c037ece21dcb3e79701a3d46aa"
+  integrity sha512-XH0ap2SWWUivxMhy4s3yPWpu5q+6qHwo2cAMET8WkUSYM6cmqIGTkE7OvKt5xVswTdtROF3MkvDSCciJZ5BvJQ==
 
-"@firebase/app-check-types@0.5.5":
-  version "0.5.5"
-  resolved "https://registry.yarnpkg.com/@firebase/app-check-types/-/app-check-types-0.5.5.tgz#e7fabc29e60187f6c9fac0586b1f1807795e2758"
-  integrity sha512-+DF4gzFrlwGFyky38o4T/YN/r51l70yCtJ2HTkwmRj8FCMwPjm4hLH4fQbj6BUvzkiFqliBkitFsRpf1/YZkWA==
+"@firebase/app-check-types@0.6.0":
+  version "0.6.0"
+  resolved "https://registry.yarnpkg.com/@firebase/app-check-types/-/app-check-types-0.6.0.tgz#84a126240bd309e31f606a6605472c68d7f2bfaf"
+  integrity sha512-67be9hV1W1Tc4av/tPSNwk9IX22sVsnOfJLQnZu08vz41vRHVKlatAgmB6q8XiuDzOBTCxHthY2RZjkI1DLjeg==
 
-"@firebase/app-check@0.13.2":
-  version "0.13.2"
-  resolved "https://registry.yarnpkg.com/@firebase/app-check/-/app-check-0.13.2.tgz#bbed64106107baad4657e911572842e2916c5428"
-  integrity sha512-RdnJh8H3aPpFFEC8XCHsa20u+6trTJIAa0IdgXW5Og+vwfRg1qzOwCXSkN5bvm7nCvevpoKHiiJ5vgRrWriFoA==
+"@firebase/app-check@0.14.0":
+  version "0.14.0"
+  resolved "https://registry.yarnpkg.com/@firebase/app-check/-/app-check-0.14.0.tgz#61ba546b323e81c2652db3367e9963f9c11fe879"
+  integrity sha512-gidCtpXxMlkNy/VSTzDpL8+fDD5OW/xT+41OV05EDl0zZeEThS0HOq2tXc7umY4hp9GhXeWZfGaLIJmUu3jiog==
   dependencies:
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/app-compat@0.5.23":
-  version "0.5.23"
-  resolved "https://registry.yarnpkg.com/@firebase/app-compat/-/app-compat-0.5.23.tgz#56344b6cf6ea01bbae67975360b75f6cf68644bc"
-  integrity sha512-FOxB9dWRTwLxP8XMRUF2GMQVYFRhdk6UZE3aHPsaA+hIquX9uWOwfadvz+qTGacjuyzv5ywABT44ONIBNhzjzg==
+"@firebase/app-compat@0.5.24":
+  version "0.5.24"
+  resolved "https://registry.yarnpkg.com/@firebase/app-compat/-/app-compat-0.5.24.tgz#bef384ea1ac870a0a414040593c6f43d24b0c8d2"
+  integrity sha512-0RtW6DmLQ+ICYG0t4wt3xhodDoYXwJmaAVfrvBW6p77I3PAemB+64zQxxpm1eG8BgE+CW6L4nYGTxNfeF3hIEQ==
   dependencies:
-    "@firebase/app" "0.16.7"
-    "@firebase/component" "0.7.5"
+    "@firebase/app" "0.16.8"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/app-types@0.9.6":
@@ -916,26 +916,26 @@
   dependencies:
     "@firebase/logger" "0.5.2"
 
-"@firebase/app@0.16.7":
-  version "0.16.7"
-  resolved "https://registry.yarnpkg.com/@firebase/app/-/app-0.16.7.tgz#7d43efb3775681217c74da73f64fe044b6fee2b4"
-  integrity sha512-XytLYWMxaONsP81WtCB7rhSD5gjjXTYKP3Cz6+NhQKXKL4sLXlHafBPsxnWSvK8o9bokuUoWCLnABCGU6/SJ3A==
+"@firebase/app@0.16.8":
+  version "0.16.8"
+  resolved "https://registry.yarnpkg.com/@firebase/app/-/app-0.16.8.tgz#1621b7e45f46958225a55c6a6a13dccaa32a7a93"
+  integrity sha512-S2FpkaySmG+sUTJ93c8GwySfUOKSLaHJVuQokWHoZmH3qrQQKvWk3A3lYfKu7ytpBbsppNB/+WbJDzOvaoGKlA==
   dependencies:
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     idb "7.1.1"
     tslib "^2.1.0"
 
-"@firebase/auth-compat@0.6.16":
-  version "0.6.16"
-  resolved "https://registry.yarnpkg.com/@firebase/auth-compat/-/auth-compat-0.6.16.tgz#359bb55d117032f185a8f65a0a8e28164a898480"
-  integrity sha512-aNO/GQGv2gBQe4W/uKGZbUK6flKpJOFbtxakxRf2oiyGgJUdTyHSM7QB3dIQvF6bDB6w7qJ4YnP2cxgHcXu5Wg==
+"@firebase/auth-compat@0.6.17":
+  version "0.6.17"
+  resolved "https://registry.yarnpkg.com/@firebase/auth-compat/-/auth-compat-0.6.17.tgz#125b961599d28f138c1f1ba3d8e6e401193666d3"
+  integrity sha512-0fxZi+smUYFdjPwl4dX0x7HfASMhClYJGZ6H3lzArmtGk0eUCUDJJDMAI8UREd+5rbXPX1bdOW6bKm+/CdLYGA==
   dependencies:
-    "@firebase/auth" "1.13.11"
+    "@firebase/auth" "1.13.12"
     "@firebase/auth-types" "0.13.2"
-    "@firebase/component" "0.7.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/component" "0.7.6"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/auth-interop-types@0.2.6":
@@ -948,37 +948,36 @@
   resolved "https://registry.yarnpkg.com/@firebase/auth-types/-/auth-types-0.13.2.tgz#9dbf431cf1dd0302da36592e8c744b878101ad02"
   integrity sha512-OU+miuoSxIWYN7GT291d2ylVJBL3k/OePo7/JDSoQtkFQoEiGBc4AHuMjj/seqFIsHrqnjrAfRCk4pfufoJolQ==
 
-"@firebase/auth@1.13.11":
-  version "1.13.11"
-  resolved "https://registry.yarnpkg.com/@firebase/auth/-/auth-1.13.11.tgz#b02e637320467fa5f5c1c3de956898ef7e6f255c"
-  integrity sha512-jPl++13+Lq8k9J0PVssghSY5pCAOpCsrqEgPXyPgjSr66bHK7yd+Dd9GKrFBczev1EwSjx93aU1XODGFgFOKBg==
+"@firebase/auth@1.13.12":
+  version "1.13.12"
+  resolved "https://registry.yarnpkg.com/@firebase/auth/-/auth-1.13.12.tgz#42f8c7183a156817aac2a6fc9ea1f7e2999362bd"
+  integrity sha512-2s7LplM5LShicsE1F1YanJoZnFO5uAtFeIdbKOl16RdCOS1QQFmSUKVtY1m5y9eKhxiLY/YKAZ7BJJg0VLEYsQ==
   dependencies:
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/component@0.7.5":
-  version "0.7.5"
-  resolved "https://registry.yarnpkg.com/@firebase/component/-/component-0.7.5.tgz#07c90c38f7c227df469278664e50b375a3c9f371"
-  integrity sha512-vuFDcL91Q+2ZuBJkyOh86T4q0B4ffNTDjc/A38tybO56odQABxRTFLTIowCWqAKeIcgo37GowWMVgFF73gD8Qw==
+"@firebase/component@0.7.6":
+  version "0.7.6"
+  resolved "https://registry.yarnpkg.com/@firebase/component/-/component-0.7.6.tgz#755863f39390518bda49cb85e40cbdff272e6d8d"
+  integrity sha512-M9+ay4ux2loCZdhZtzTiQZCuP3TSfJRQ4jBKRUj5iPZyJj7Rxch/9PL2DijRV8142Ma8fpdo7tu0Bh1IGtDi5w==
   dependencies:
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/crashlytics@0.2.0":
-  version "0.2.0"
-  resolved "https://registry.yarnpkg.com/@firebase/crashlytics/-/crashlytics-0.2.0.tgz#fef71535d27732814cae32d3d99e4bf921508ace"
-  integrity sha512-kPcLgJlWJQ/x6bbdfROagqmdTPkm+2ZBXWbVz6GPOZN556d5mYAk+PHsGL+1HgJ8YCm9bJD5O4HRpNwRqUlaTg==
+"@firebase/crashlytics@0.2.1":
+  version "0.2.1"
+  resolved "https://registry.yarnpkg.com/@firebase/crashlytics/-/crashlytics-0.2.1.tgz#c33764359a68f60911ee653d6d466e21c4fe0b7b"
+  integrity sha512-S7XU53L5KmeKx2wJOngWhfmIUMt8AdNdxBYIo1ag5tZBHt2bA3Ml3xlacqZ4r9HaRsU6X2dO+dLHEl/fTcnvzg==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/installations" "0.6.24"
-    "@firebase/util" "1.15.3"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
+    "@firebase/util" "1.15.4"
     "@opentelemetry/api" "^1.10.0"
+    "@opentelemetry/browser-api" "^0.1.0"
     "@opentelemetry/browser-instrumentation" "^0.11.0"
     "@opentelemetry/core" "^3.1.1"
-    "@opentelemetry/exporter-logs-otlp-http" "^0.301.2"
-    "@opentelemetry/exporter-trace-otlp-proto" "^0.301.2"
     "@opentelemetry/instrumentation" "^0.301.2"
     "@opentelemetry/instrumentation-document-load" "^0.70.0"
     "@opentelemetry/instrumentation-fetch" "^0.301.2"
@@ -991,59 +990,59 @@
     "@opentelemetry/semantic-conventions" "^1.45.0"
     tslib "^2.1.0"
 
-"@firebase/data-connect@0.7.4":
-  version "0.7.4"
-  resolved "https://registry.yarnpkg.com/@firebase/data-connect/-/data-connect-0.7.4.tgz#4a5b3f32ee922a07b07c6645eb47607005cc7e02"
-  integrity sha512-su1aGWlzhxb+xtggCUSsufJn1FDa06SBDK71y+fpQ+g2zMhMExik6FUv/odkKzOF/xfWVjabCbWBcjJY3MceDA==
+"@firebase/data-connect@0.7.5":
+  version "0.7.5"
+  resolved "https://registry.yarnpkg.com/@firebase/data-connect/-/data-connect-0.7.5.tgz#a3b3e6420cb524a5f686313aeb440c8495d82976"
+  integrity sha512-YLUGiUqqAcW8IXv2Q3mPmeGBKVwY4pn1StGwyGPJbuRdPG03aYTf+EVsbB7pUkYf1w46sfQuvEmfyIFfHf6ZXg==
   dependencies:
     "@firebase/auth-interop-types" "0.2.6"
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/database-compat@2.1.8":
-  version "2.1.8"
-  resolved "https://registry.yarnpkg.com/@firebase/database-compat/-/database-compat-2.1.8.tgz#88ea6d12139348991c95ac09cd0bf7cce730acc5"
-  integrity sha512-wCMI122co2+rbldcZALIgmFoVn0Pj+PAuCjo0zvppMaPm/ksmK9twpmGCrmbUVjqe6xRs0YkCrKlblNujG2cpQ==
+"@firebase/database-compat@2.1.9":
+  version "2.1.9"
+  resolved "https://registry.yarnpkg.com/@firebase/database-compat/-/database-compat-2.1.9.tgz#3c7ff018bf0fcacc4841d6f35e2ebb5f2c1f0918"
+  integrity sha512-BMLyRFVS0lqMEQm4fvH5sPzD7QvmrRfp/QoK0+V6mw75HG5JXA4PMpTmeOn0V2TKFiv1nVNU5IO6MJPU86Ph+A==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/database" "1.1.6"
-    "@firebase/database-types" "1.0.22"
+    "@firebase/component" "0.7.6"
+    "@firebase/database" "1.1.7"
+    "@firebase/database-types" "1.0.23"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/database-types@1.0.22":
-  version "1.0.22"
-  resolved "https://registry.yarnpkg.com/@firebase/database-types/-/database-types-1.0.22.tgz#191314740bff07a90df09254aaab61638e15564b"
-  integrity sha512-YAZNXsjY9EQQ+pKw/3ax8n5FgolHC7Qew7EY5RceYdl0R2ZP+kCv1O0DkKlcceue8uQCOreHCNN7PWVFpY1Nug==
+"@firebase/database-types@1.0.23":
+  version "1.0.23"
+  resolved "https://registry.yarnpkg.com/@firebase/database-types/-/database-types-1.0.23.tgz#3022d42537e1aac50212b99deabc9ffc4186bdde"
+  integrity sha512-+nSXjrjM7nGvixjfv6nlXDd2El0UC1HVb86TO3rOzVGk/BV/qyfsrBKLZlMfa0q/W1/RIGK0VDStcf/jZ7XpRg==
   dependencies:
     "@firebase/app-types" "0.9.6"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
 
-"@firebase/database@1.1.6":
-  version "1.1.6"
-  resolved "https://registry.yarnpkg.com/@firebase/database/-/database-1.1.6.tgz#8fd2f79e4e455e89c6ce0eca49e5d5821cbcc1e1"
-  integrity sha512-nPktjjCWA9TSJUc0KtStBRugI6AF1b53qOlDvXkHtueIBt1sOhPzCT7S2gtxrs07S9jGA2o7J5faEa/PFAXomg==
+"@firebase/database@1.1.7":
+  version "1.1.7"
+  resolved "https://registry.yarnpkg.com/@firebase/database/-/database-1.1.7.tgz#137ae2ba8e45abd5ead8aea4aa3ca9e3ee2b5b93"
+  integrity sha512-5NDqCxRUxh39hsL90+vqI3vJJWQtV/jrkoulaKybvuh9Hc91RMMUyZ1EWaHH6oSGOSoXTj4BK3AzbiRevheTeA==
   dependencies:
-    "@firebase/app-check-interop-types" "0.3.5"
+    "@firebase/app-check-interop-types" "0.3.6"
     "@firebase/auth-interop-types" "0.2.6"
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     faye-websocket "0.11.4"
     tslib "^2.1.0"
 
-"@firebase/firestore-compat@0.4.18":
-  version "0.4.18"
-  resolved "https://registry.yarnpkg.com/@firebase/firestore-compat/-/firestore-compat-0.4.18.tgz#a6915eb21e133a0bfb90bd0214facf13f6b9e9e4"
-  integrity sha512-kGtVBhgdDRKj+4SDOtXrWIiIj/EULCxMfJKiTn1mxDmxFx/OQqZP+1BfUXnybILXSTA5gcAEMSD+QZEtS8Y6sA==
+"@firebase/firestore-compat@0.4.19":
+  version "0.4.19"
+  resolved "https://registry.yarnpkg.com/@firebase/firestore-compat/-/firestore-compat-0.4.19.tgz#7dfcf12f9e4a8555a531380c1fce3ecac37c9bb2"
+  integrity sha512-wjFbpKYHOvFVh62pXh1GpPKDx+LTZabHQqcxKJY3+gC+t53eJXP2FdJYXJAAoPyxPD8AZHaYPXVFBw350VwZVg==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/firestore" "4.20.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/firestore" "4.21.0"
     "@firebase/firestore-types" "3.0.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/firestore-types@3.0.5":
@@ -1051,29 +1050,29 @@
   resolved "https://registry.yarnpkg.com/@firebase/firestore-types/-/firestore-types-3.0.5.tgz#bcec2047e246e31f6af475feb7e1cda6f413416b"
   integrity sha512-dbdMAQkMd5dwWc48eupz/Y6/E9ruat3+gY5lhVKscvvT/HnDBEEMzJW38zdKhgdnglZHGk2vUsJMOHAphMHGMA==
 
-"@firebase/firestore@4.20.0":
-  version "4.20.0"
-  resolved "https://registry.yarnpkg.com/@firebase/firestore/-/firestore-4.20.0.tgz#68f8a7549d989e567a3ab48d8a4ed85cdf178e91"
-  integrity sha512-reF9+TgS10kA4lqLrDdP/Za5IRxt5O1FXzowZ32MQn09DQwHQa0gndXgO/p6RmPL+pxwwl8XYdU4qLuFK4XeCg==
+"@firebase/firestore@4.21.0":
+  version "4.21.0"
+  resolved "https://registry.yarnpkg.com/@firebase/firestore/-/firestore-4.21.0.tgz#2b3e57e1f67f07dbc8e8537ed5018e18c7d38103"
+  integrity sha512-2TxqkBA//xFACRZhFkq86E91IgzAwh8VXRYrlbeMT05f7xsaNxojVbmwNZZa1FsSq+rQGInAUfFZIyS5oCUAFA==
   dependencies:
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     "@firebase/webchannel-wrapper" "1.0.7"
-    "@grpc/grpc-js" "~1.9.0"
-    "@grpc/proto-loader" "^0.7.8"
+    "@grpc/grpc-js" "~1.14.7"
+    "@grpc/proto-loader" "^0.8.0"
     re2js "^2.8.3"
     tslib "^2.1.0"
 
-"@firebase/functions-compat@0.5.0":
-  version "0.5.0"
-  resolved "https://registry.yarnpkg.com/@firebase/functions-compat/-/functions-compat-0.5.0.tgz#765885e563e748afe397999ef49bb2a6f2013099"
-  integrity sha512-T3BDIToESZUHt7438wyKYMkRjKg3m1xAIux5fVpNvTRQlDOFLukWniQWBDhJ2znpU9kxMTR6+e31TVo8P15PZw==
+"@firebase/functions-compat@0.5.1":
+  version "0.5.1"
+  resolved "https://registry.yarnpkg.com/@firebase/functions-compat/-/functions-compat-0.5.1.tgz#1ed2e4bda74f4a11f03ad14dc55792358562e0fd"
+  integrity sha512-jdV8MupxUt77VGwN6OiOboZx50u7NrjJRFXv32jNJnr2ZEiwOT5sHJcwWf4Y6Pe0aHwlYnXOts7ri3PyrYV0GQ==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/functions" "0.14.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/functions" "0.15.0"
     "@firebase/functions-types" "0.6.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/functions-types@0.6.5":
@@ -1081,27 +1080,27 @@
   resolved "https://registry.yarnpkg.com/@firebase/functions-types/-/functions-types-0.6.5.tgz#bfbc7e385ec448465043e8d748d971a3be0b3e1d"
   integrity sha512-Zc0pURjthHXzSj54ZivCkzKDSV1r/wIpnmHdhq82q2yFFPVoncG/ZJjnVMiANvQfeww/QnElhzODpfwUucVwdA==
 
-"@firebase/functions@0.14.0":
-  version "0.14.0"
-  resolved "https://registry.yarnpkg.com/@firebase/functions/-/functions-0.14.0.tgz#2e96bb04edbfedb8eba25c29ba6d354ea0aece88"
-  integrity sha512-DhuYFr0eMhp+s/PNEk6SiMsYkc00+XVOUeKbrl8MOzQNZI3SKQpqoDR1d+keNDAutwmHRWTUAdXBoVPD+xxVUw==
+"@firebase/functions@0.15.0":
+  version "0.15.0"
+  resolved "https://registry.yarnpkg.com/@firebase/functions/-/functions-0.15.0.tgz#418a74a676f601bae10d0ce7d95fcda90216a57e"
+  integrity sha512-5dPAoVUxn0GuSWeGhi2E7yLJk5kcE+GgZcXB25jH9tQRYkX9LwliK2g0NqG4AzVFX+TwRPtcDv4taHDOiG8wzA==
   dependencies:
-    "@firebase/app-check-interop-types" "0.3.5"
+    "@firebase/app-check-interop-types" "0.3.6"
     "@firebase/auth-interop-types" "0.2.6"
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/messaging-interop-types" "0.2.6"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/installations-compat@0.2.24":
-  version "0.2.24"
-  resolved "https://registry.yarnpkg.com/@firebase/installations-compat/-/installations-compat-0.2.24.tgz#f7073cd7123b47152292430954e6614867fb60e1"
-  integrity sha512-8M5nlcWwYt881x83COP2odq5vgf+NgwJh+RMd4LRSv8JI1pxwDfgrDJOERrjTgfC9J5Z0vnQX4b1pdN914e0Zw==
+"@firebase/installations-compat@0.2.25":
+  version "0.2.25"
+  resolved "https://registry.yarnpkg.com/@firebase/installations-compat/-/installations-compat-0.2.25.tgz#b830aac24fea42368ace42b1eb7aea186ae3b567"
+  integrity sha512-WajrcjskfJH0Zx944fNHjdQOoiTPsYgs8RnaBATBtNoaxQrf3XDiHEg2T5RLirfCBH5n5XiCkZYZIfLKBuhDAw==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/installations" "0.6.24"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
     "@firebase/installations-types" "0.5.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/installations-types@0.5.5":
@@ -1109,13 +1108,13 @@
   resolved "https://registry.yarnpkg.com/@firebase/installations-types/-/installations-types-0.5.5.tgz#92738c67b72aec95b1216d625f7904907a3c5d91"
   integrity sha512-e9UYcju3puDl1vdrcKIi5dExzHLameOT/Tc61Q48PYwxtsM1NzZh/ikGbdBQTsbRgg0EMZqdPr0/m5ODUBobrg==
 
-"@firebase/installations@0.6.24":
-  version "0.6.24"
-  resolved "https://registry.yarnpkg.com/@firebase/installations/-/installations-0.6.24.tgz#790ac5cae6ef83541b19a71bf14e1047c1b1af7a"
-  integrity sha512-Ui52ey8wHoWqkBbXRKJEKYWylI0JZogZmoLS+o8Anh1bxWtK27ZYjLla1UJAAdC5DCKLJ2qAp0VpJOjg8VOX1g==
+"@firebase/installations@0.6.25":
+  version "0.6.25"
+  resolved "https://registry.yarnpkg.com/@firebase/installations/-/installations-0.6.25.tgz#e908f7b6f1ad6942ed5e9503475d6659e1e2a81e"
+  integrity sha512-FY8+T2unLWEhyO3j9gdUV1/alEBjuN96jbl+KrgHXChGdgKtTdB9Imd14Ya+VXaZimi2H2gtR33fXVLPtl+UEg==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/component" "0.7.6"
+    "@firebase/util" "1.15.4"
     idb "7.1.1"
     tslib "^2.1.0"
 
@@ -1126,14 +1125,14 @@
   dependencies:
     tslib "^2.1.0"
 
-"@firebase/messaging-compat@0.2.30":
-  version "0.2.30"
-  resolved "https://registry.yarnpkg.com/@firebase/messaging-compat/-/messaging-compat-0.2.30.tgz#a1d51d5143fb9edb44f828b7f9eb227d58b77309"
-  integrity sha512-m1DPT2ET5x0qYqXLoHwKMAyf1mgZZOhuoE6H6/H4OPsp8zSxMIDEFPaW7MaffPJsCA5J7kHzo+BHVNXK4ZoV+w==
+"@firebase/messaging-compat@0.2.31":
+  version "0.2.31"
+  resolved "https://registry.yarnpkg.com/@firebase/messaging-compat/-/messaging-compat-0.2.31.tgz#999e00fd7dc58ba342919c88740e56f6133bebbb"
+  integrity sha512-JPVsBmIMFXxgD5sBPioPElfOG/YnVQTfyU2z9Gar66JMBKRf3JKMLbf5Jh3BR02bk2z6SFcHt0wkv7OML0hRJg==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/messaging" "0.13.3"
-    "@firebase/util" "1.15.3"
+    "@firebase/component" "0.7.6"
+    "@firebase/messaging" "0.13.4"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/messaging-interop-types@0.2.6":
@@ -1141,28 +1140,28 @@
   resolved "https://registry.yarnpkg.com/@firebase/messaging-interop-types/-/messaging-interop-types-0.2.6.tgz#c98f1658467749b8a31e4069bf67b1e7b949c68f"
   integrity sha512-MVzvkKe2V4H2dHu5oOxRfeKQcfTwWmCgnzsC4V1q3ixun5iiL8riCZ2qI35rDhCL4glPGiu0jHxDbpVNuTKfow==
 
-"@firebase/messaging@0.13.3":
-  version "0.13.3"
-  resolved "https://registry.yarnpkg.com/@firebase/messaging/-/messaging-0.13.3.tgz#725142b6fd3f0fe6405526d6e020fe04b744a83d"
-  integrity sha512-nRXPAp+z0kA3KziJtRY9kktHECvRwaaONzHvislFgllhCwJMscW7icWNQA5IjyP8Uc2+GS/4px8Uz6rx6ftTag==
+"@firebase/messaging@0.13.4":
+  version "0.13.4"
+  resolved "https://registry.yarnpkg.com/@firebase/messaging/-/messaging-0.13.4.tgz#2cac02e919ee2a62b430facc3d327d0d7421bae6"
+  integrity sha512-fRRdUoMl4+C/v1VH1XifdMXCGYWHf8uuUdjK4PTgRDhdc/kypfJS885zx46brZJhRjvdAMmQcJrFZSvf3cva4g==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/installations" "0.6.24"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
     "@firebase/messaging-interop-types" "0.2.6"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     idb "7.1.1"
     tslib "^2.1.0"
 
-"@firebase/performance-compat@0.2.27":
-  version "0.2.27"
-  resolved "https://registry.yarnpkg.com/@firebase/performance-compat/-/performance-compat-0.2.27.tgz#e8fdc5749eac6728f66b92a32da362faa46886b5"
-  integrity sha512-O/ozTf/EbChN94Pk7bd1eUC0PAC36726AwsaiJyC0bZzSBWfLGSWASGPH5pebUWXQPJtGxIJYRkkbX5l0Qa+Hw==
+"@firebase/performance-compat@0.2.28":
+  version "0.2.28"
+  resolved "https://registry.yarnpkg.com/@firebase/performance-compat/-/performance-compat-0.2.28.tgz#35cd204db760272f422ab676ff860e6320650ad6"
+  integrity sha512-4c5v7iA4t674U4UJ9PMZvdd7ey9X2vTUnaCz6vDMjDsv+SFoz2jUlHI3RD9ySwcwsbe/mkoaWxz3iUSxZt+9+A==
   dependencies:
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/performance" "0.7.14"
+    "@firebase/performance" "0.7.15"
     "@firebase/performance-types" "0.2.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/performance-types@0.2.5":
@@ -1170,28 +1169,28 @@
   resolved "https://registry.yarnpkg.com/@firebase/performance-types/-/performance-types-0.2.5.tgz#8b43ddc73a072b5c78c14d593cc3351b67c26c5e"
   integrity sha512-PRzOgB+/M+6AKlEkY8a9xy5Ff5SfZPIh4iShXhn2WAcL/euSbK7bdLqWysHduunNJhGFsXa22Ag3ixqL6rQtYg==
 
-"@firebase/performance@0.7.14":
-  version "0.7.14"
-  resolved "https://registry.yarnpkg.com/@firebase/performance/-/performance-0.7.14.tgz#34b2f12d8922b6c2557f2030140295c0433ada4b"
-  integrity sha512-9PH1XEZVHErxGdbXluvGz4Uyjw4W955H8v7Mv9rHIybRrg5F2Ac2tvf5+mSf5EtnxWNmxrD2WLnvMFaZP4sMrQ==
+"@firebase/performance@0.7.15":
+  version "0.7.15"
+  resolved "https://registry.yarnpkg.com/@firebase/performance/-/performance-0.7.15.tgz#1ef334c58c21b1ff22d335fb7a360b24a97e91ac"
+  integrity sha512-1XpCEvOH+Cn2qdqmvkHq21I+EqlYwlyU+18v6ISrtKKxMFxJ2mYambiot0YOb+oD6f5neBQaB8azNgy94Bll6g==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/installations" "0.6.24"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
     web-vitals "^4.2.4"
 
-"@firebase/remote-config-compat@0.2.31":
-  version "0.2.31"
-  resolved "https://registry.yarnpkg.com/@firebase/remote-config-compat/-/remote-config-compat-0.2.31.tgz#a8ff7c0db63fb263f245f64174047569de717262"
-  integrity sha512-dFLula2ecm74Zbed5bWMgnDNh3djFFqn9DjJYgMxoqrlJZjT0MNWnaQQXpkmw2WE9GzyIkaYS7HuxxLW4Fo8NQ==
+"@firebase/remote-config-compat@0.2.32":
+  version "0.2.32"
+  resolved "https://registry.yarnpkg.com/@firebase/remote-config-compat/-/remote-config-compat-0.2.32.tgz#77ade2878bf5fbf87bb349e841ac66a74870d749"
+  integrity sha512-b5WUUoRqrSrC7TSfyCeU2ptcfTQZwl5J8hyOH3Pw2BOhKhnwi5S47qF5KIEY7YpDZ7nfv8JA71u9WbSo2O5Ahw==
   dependencies:
-    "@firebase/component" "0.7.5"
+    "@firebase/component" "0.7.6"
     "@firebase/logger" "0.5.2"
-    "@firebase/remote-config" "0.10.0"
+    "@firebase/remote-config" "0.10.1"
     "@firebase/remote-config-types" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/remote-config-types@0.5.2":
@@ -1199,26 +1198,26 @@
   resolved "https://registry.yarnpkg.com/@firebase/remote-config-types/-/remote-config-types-0.5.2.tgz#6c1af391603b0dd1180ca0fc367a6ffbb69ce41e"
   integrity sha512-i8k1omVfoAnaT1ZPv2FFjxMZrATYsO/GnFgHEj5+7fAJLzi8wLnGGv1WK06oEAD6ltrWXSO1HzeNyajn/NjMWw==
 
-"@firebase/remote-config@0.10.0":
-  version "0.10.0"
-  resolved "https://registry.yarnpkg.com/@firebase/remote-config/-/remote-config-0.10.0.tgz#a9faa9aba05cfb4dc105757b29d4c357a1c768dc"
-  integrity sha512-lmVTu4jNvOmnrbPPDjhHpb2BdqiP/bwpQtpLSEaLKsYZ+srS6pS6Wfj5Ng1Dbon/HnpPA7Ph5gkI7l1ageGweQ==
+"@firebase/remote-config@0.10.1":
+  version "0.10.1"
+  resolved "https://registry.yarnpkg.com/@firebase/remote-config/-/remote-config-0.10.1.tgz#ea83f68bb3dccd220c39a5d335a29012faf434d9"
+  integrity sha512-nIxZeuH6WigiEPPjdRbtINC3iVCdwXYRpl6pT8Pj4lk18w4+QT3i+IkSQVfD9oPV51+k2NE1nOohCrL68vL+hA==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/installations" "0.6.24"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
     "@firebase/logger" "0.5.2"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/storage-compat@0.4.6":
-  version "0.4.6"
-  resolved "https://registry.yarnpkg.com/@firebase/storage-compat/-/storage-compat-0.4.6.tgz#3dd6ecc71dfaca1c813bf33e8e03ef3bc31bab63"
-  integrity sha512-te0IsqX1bM+OZCJF7jNSKXcMqCA2yYmpshRHjX4axy0lI/P9ZP9GLjEZMVL8wrjUWF4e3cZxMZTbck3Zd5E1hA==
+"@firebase/storage-compat@0.4.7":
+  version "0.4.7"
+  resolved "https://registry.yarnpkg.com/@firebase/storage-compat/-/storage-compat-0.4.7.tgz#8112a8370d219ce9ba779c45c6bf3a3a300ba972"
+  integrity sha512-tPFfN+azcQPQQz5ZsDNRtV2LMTzkSLyZ7SAWP3ZbXRxvmVqYdZ8sWWiFGABIQ1f9M4Z109pd6734dCIp7tv9EA==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/storage" "0.14.6"
+    "@firebase/component" "0.7.6"
+    "@firebase/storage" "0.14.7"
     "@firebase/storage-types" "0.8.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
 "@firebase/storage-types@0.8.5":
@@ -1226,19 +1225,19 @@
   resolved "https://registry.yarnpkg.com/@firebase/storage-types/-/storage-types-0.8.5.tgz#fcfac15c7ad60e655419891912ce9a649bc4eee5"
   integrity sha512-GEDs5P+rNUfNcS+wxIdOLAHficife2YXtvTJnyi3ssrX11AAtBg+nDUdbYh8vuBzWehVQZPmztGUUnud4L+4yg==
 
-"@firebase/storage@0.14.6":
-  version "0.14.6"
-  resolved "https://registry.yarnpkg.com/@firebase/storage/-/storage-0.14.6.tgz#fec42d81c2f58e118c3116d461977c1aa9d5e612"
-  integrity sha512-9WjohxpjbfcySjCp8kIbd1ZhtmCQFQLqPtDQ+wmZ5PVXimTDjDsSx/RZjwwK89MjCTXB9fCdmvZkJxplZn4W1A==
+"@firebase/storage@0.14.7":
+  version "0.14.7"
+  resolved "https://registry.yarnpkg.com/@firebase/storage/-/storage-0.14.7.tgz#2c425d35ff422396a00a00236dfb629cfb01b28f"
+  integrity sha512-RZoRd6JKjSCcH9p6t8WXhPo/yNZBqUZULE7OhkrdWtB6DAKFH5N0CxfvNWxaRGl2Mt7sphMGxGXS4/Lgtpo+zg==
   dependencies:
-    "@firebase/component" "0.7.5"
-    "@firebase/util" "1.15.3"
+    "@firebase/component" "0.7.6"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/util@1.15.3":
-  version "1.15.3"
-  resolved "https://registry.yarnpkg.com/@firebase/util/-/util-1.15.3.tgz#396def73437c95ca9373945e6137caf86286c58a"
-  integrity sha512-c/z/gaIlaaLZEuGbE6sLUuJ61tskg1JghvhcNQzW948ASBinbVBBRnZTC4b4yt4LaEtJQkYlyzqLHcutFwEIvA==
+"@firebase/util@1.15.4":
+  version "1.15.4"
+  resolved "https://registry.yarnpkg.com/@firebase/util/-/util-1.15.4.tgz#0668f23c1991e17cf655b435b3102328464fad91"
+  integrity sha512-gH8uzWK4Iar/utbiSDqYTaCFVI9rGDGgbGt6eebInKmobQ+jm5aWvDPsFG8YJ9aP+rk/gOYNWa7XFSTS1+aXbA==
   dependencies:
     tslib "^2.1.0"
 
@@ -1247,23 +1246,13 @@
   resolved "https://registry.yarnpkg.com/@firebase/webchannel-wrapper/-/webchannel-wrapper-1.0.7.tgz#45a201ad457323f8fda59c17cc4be11c8908cd4a"
   integrity sha512-phBFwieDLvkZGYN9CE9ZFNEIoBVksprzsnCzQejCmCHtgwCXReeuRpoEGN9C4EbhONztv8NRV1tau6Rb9pONwQ==
 
-"@grpc/grpc-js@1.14.6", "@grpc/grpc-js@~1.9.0":
+"@grpc/grpc-js@1.14.6", "@grpc/grpc-js@~1.14.7":
   version "1.14.6"
   resolved "https://registry.yarnpkg.com/@grpc/grpc-js/-/grpc-js-1.14.6.tgz#f3f3d65315bf9b45252f575e4cc142148c587cac"
   integrity sha512-SgC/B3/VZ8lTyOZ4Cwk6f1skWhmkNAaVfiX90qd5u1rRXGKk1//8FTUEN9GvOUq7rfWIqAYkA3CoyumYVpOS6g==
   dependencies:
     "@grpc/proto-loader" "^0.8.0"
     "@js-sdsl/ordered-map" "^4.4.2"
-
-"@grpc/proto-loader@^0.7.8":
-  version "0.7.15"
-  resolved "https://registry.yarnpkg.com/@grpc/proto-loader/-/proto-loader-0.7.15.tgz#4cdfbf35a35461fc843abe8b9e2c0770b5095e60"
-  integrity sha512-tMXdRCfYVixjuFK+Hk0Q1s38gV9zDiDJfWL3h1rv4Qc39oILCu1TRTDt7+fGUI8K4G1Fj125Hx/ru3azECWTyQ==
-  dependencies:
-    lodash.camelcase "^4.3.0"
-    long "^5.0.0"
-    protobufjs "^7.2.5"
-    yargs "^17.7.2"
 
 "@grpc/proto-loader@^0.8.0":
   version "0.8.1"
@@ -1590,24 +1579,6 @@
   dependencies:
     "@opentelemetry/semantic-conventions" "^1.29.0"
 
-"@opentelemetry/exporter-logs-otlp-http@^0.301.2":
-  version "0.301.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/exporter-logs-otlp-http/-/exporter-logs-otlp-http-0.301.2.tgz#7c85ecbca2279123bc48147b6954659e6550d2d8"
-  integrity sha512-l3K1Fp2qaxAS8wKPyjVm7/QfnvJXZZfPuGXa+AYzNeoOk6qxcZwWZhLe9SYemWxDrtPTl3Mj82diLgVzbz54Hw==
-  dependencies:
-    "@opentelemetry/otlp-exporter-base" "0.301.2"
-    "@opentelemetry/otlp-transformer" "0.301.2"
-    "@opentelemetry/sdk-logs" "3.1.1"
-
-"@opentelemetry/exporter-trace-otlp-proto@^0.301.2":
-  version "0.301.2"
-  resolved "https://registry.yarnpkg.com/@opentelemetry/exporter-trace-otlp-proto/-/exporter-trace-otlp-proto-0.301.2.tgz#914d6465aa12540dac1385038f1274a8410bd5f1"
-  integrity sha512-3MOk/LZJI/5D5Wq6F1B0+TclRwyLZI4hoqOnAl4PcPBfbaBZND5IplOD4tWLV4QtwobYeCyZwP9DpeKBLPWviw==
-  dependencies:
-    "@opentelemetry/otlp-exporter-base" "0.301.2"
-    "@opentelemetry/otlp-transformer" "0.301.2"
-    "@opentelemetry/sdk-trace" "3.1.1"
-
 "@opentelemetry/instrumentation-document-load@^0.70.0":
   version "0.70.1"
   resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation-document-load/-/instrumentation-document-load-0.70.1.tgz#2d8843cb5c6b605e75c188acf344e96ed30649a2"
@@ -1646,7 +1617,7 @@
     import-in-the-middle "^3.0.0"
     require-in-the-middle "^8.0.0"
 
-"@opentelemetry/otlp-exporter-base@0.301.2", "@opentelemetry/otlp-exporter-base@^0.301.2":
+"@opentelemetry/otlp-exporter-base@^0.301.2":
   version "0.301.2"
   resolved "https://registry.yarnpkg.com/@opentelemetry/otlp-exporter-base/-/otlp-exporter-base-0.301.2.tgz#991c14f4c026352af12f531b3aad27d8a2126b3b"
   integrity sha512-XlC8Mqeqk5vY9/jXU2No4tAPDO4g7d3QqgxznctJrM1wzF/xKUiBvQwlQguGL98nEBweq2NCkXMGj4QIGSpplg==
@@ -2023,10 +1994,10 @@
   resolved "https://registry.yarnpkg.com/@types/estree/-/estree-1.0.9.tgz#cf3f0e876d7bee15a93ab925b82bf570a3904a24"
   integrity sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==
 
-"@types/express-serve-static-core@*", "@types/express-serve-static-core@^5.0.0", "@types/express-serve-static-core@^5.1.1":
-  version "5.1.3"
-  resolved "https://registry.yarnpkg.com/@types/express-serve-static-core/-/express-serve-static-core-5.1.3.tgz#9d34c88c0c9ee62b9a6e4d9f8ab8d7e29688e6b4"
-  integrity sha512-dPfW8NFiOF4wOHc7+N/QSxlY9cfSsenewGbAz8C8U/MULPd/YZ27LvJUIlzaXie7e6Ove9YunJGgC9tbHD2cKw==
+"@types/express-serve-static-core@*", "@types/express-serve-static-core@^5.0.0", "@types/express-serve-static-core@^5.1.3":
+  version "5.1.5"
+  resolved "https://registry.yarnpkg.com/@types/express-serve-static-core/-/express-serve-static-core-5.1.5.tgz#c25d71cc994b60bf585d76ccb9fde5c9345078f2"
+  integrity sha512-vsgs5l0MlHl43fH/q0GQ4lBU0NigaeQG2ojxaxA4moG/bIUIR4MytMMUCZ+zopYF0DFJFLP1ZaIriUbym0674A==
   dependencies:
     "@types/node" "*"
     "@types/qs" "*"
@@ -2101,10 +2072,10 @@
     "@types/http-errors" "*"
     "@types/node" "*"
 
-"@types/ws@^8.18.1":
-  version "8.18.1"
-  resolved "https://registry.yarnpkg.com/@types/ws/-/ws-8.18.1.tgz#48464e4bf2ddfd17db13d845467f6070ffea4aa9"
-  integrity sha512-ThVF6DCVhA8kUGy+aazFQ4kXQ7E1Ty7A3ypFOe0IcJV8O/M511G99AW24irKrW56Wt44yG9+ij8FaqoBGkuBXg==
+"@types/ws@^8.18.2":
+  version "8.18.2"
+  resolved "https://registry.yarnpkg.com/@types/ws/-/ws-8.18.2.tgz#25d6321b30ef0fddf6cc7052b4eef9ce4e412b6e"
+  integrity sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==
   dependencies:
     "@types/node" "*"
 
@@ -2453,7 +2424,7 @@ bl@^5.0.0:
     inherits "^2.0.4"
     readable-stream "^3.4.0"
 
-body-parser@^2.2.1:
+body-parser@^2.3.0:
   version "2.4.0"
   resolved "https://registry.yarnpkg.com/body-parser/-/body-parser-2.4.0.tgz#337a76249270f83e450ad385a9606ca3b4a75c06"
   integrity sha512-Ifk1KcLrxaGt1occQagQNFNNOqRt1LFuehEnHHzB8Z6cRgIxRU1TBaiIsUiCdA+gy5PL7Y1IX31DNKkRmxtXjQ==
@@ -2468,7 +2439,7 @@ body-parser@^2.2.1:
     raw-body "^3.0.2"
     type-is "^2.1.0"
 
-bonjour-service@^1.3.0:
+bonjour-service@^1.4.4:
   version "1.4.4"
   resolved "https://registry.yarnpkg.com/bonjour-service/-/bonjour-service-1.4.4.tgz#8ff5b85fa0641e0996bf40bcf61fc0c6727b66d3"
   integrity sha512-jCZcVv7eoc4QesRscwEZtSROBen+6LpKAmBIsQYQrsAeVHLyMXWX/t6eIV5KiRZYNUBl8eVqImEEMQ8L5+c/Kw==
@@ -2688,7 +2659,7 @@ compressible@~2.0.18:
   dependencies:
     mime-db ">= 1.43.0 < 2"
 
-compression@^1.8.1:
+compression@^1.8.2:
   version "1.8.2"
   resolved "https://registry.yarnpkg.com/compression/-/compression-1.8.2.tgz#781397127ae2da00c0c5f7c76bda5b2a9b32a49f"
   integrity sha512-o8vI5RE5A6EVVOd9o41jKp41aJom+QTEO/Bx8MYNjexMo/Bv2WOjUfZr+aL0WnYSgymUy6zeguqLTsIhV0gMvQ==
@@ -2707,15 +2678,10 @@ connect-history-api-fallback@^2.0.0:
   resolved "https://registry.yarnpkg.com/connect-history-api-fallback/-/connect-history-api-fallback-2.0.0.tgz#647264845251a0daf25b97ce87834cace0f5f1c8"
   integrity sha512-U73+6lQFmfiNPrYbXqr6kZ1i1wiRqXnp2nhMsINseWXO8lDau0LGEffJ8kQi4EjLZympVgRdvqjAgiZ1tgzDDA==
 
-content-disposition@^1.0.0:
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/content-disposition/-/content-disposition-1.1.0.tgz#f3db789c752d45564cc7e9e1e0b31790d4a38e17"
-  integrity sha512-5jRCH9Z/+DRP7rkvY83B+yGIGX96OYdJmzngqnw2SBSxqCFPd0w2km3s5iawpGX8krnwSGmF0FW5Nhr0Hfai3g==
-
-content-type@^1.0.5:
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/content-type/-/content-type-1.0.5.tgz#8b773162656d1d1086784c8f23a54ce6d73d7918"
-  integrity sha512-nTjqfcBFEipKdXCv4YDQWCfmcLZKm81ldF0pAopTvyrFGVbcR6P/VAAd5G7N+0tTr8QqiU0tFadD6FK4NtJwOA==
+content-disposition@^2.0.1:
+  version "2.0.1"
+  resolved "https://registry.yarnpkg.com/content-disposition/-/content-disposition-2.0.1.tgz#88a75c7a52ef9c407c96035fe83a66939c2a4dc9"
+  integrity sha512-e+H0ZXHSWYrENhQzw1LPuP4oF5MzVKmDU6d3hxlvaPEYLLg62MxtQNPRx4SYSuYJSBUgnQIG4HIN2tEtNv7Dog==
 
 content-type@^2.0.0, content-type@^2.1.0:
   version "2.1.0"
@@ -2839,24 +2805,24 @@ dns-packet@^5.2.2:
   dependencies:
     "@leichtgewicht/ip-codec" "^2.0.1"
 
-dotenv-defaults@^5.0.2:
-  version "5.0.2"
-  resolved "https://registry.yarnpkg.com/dotenv-defaults/-/dotenv-defaults-5.0.2.tgz#065c410ea516011651e9c60dae0c8902ec53d609"
-  integrity sha512-y5z4NhblzwNk8XBIYVzjLcFkANK0rxbRDO6kGOfH9QrVYIGVEX52IqwSprKVsaLHM9pnNkCSxazZF/JPydDPvA==
+dotenv-defaults@^7.0.0:
+  version "7.0.0"
+  resolved "https://registry.yarnpkg.com/dotenv-defaults/-/dotenv-defaults-7.0.0.tgz#285829d97bc6c9b6fa266374939d146ba410f3dc"
+  integrity sha512-hphZCSNOY8rpqgOiVaxcgRWVST3cRRqWihNkQB3kFG3vRlRahipNQIidnRlNTmhq8/T7x1VpUMRINpSZpK88hA==
   dependencies:
-    dotenv "^14.0.0"
+    dotenv "^18.0.10"
 
-dotenv-webpack@^9.0.0:
-  version "9.0.0"
-  resolved "https://registry.yarnpkg.com/dotenv-webpack/-/dotenv-webpack-9.0.0.tgz#076f09a75788d167d1202a8176c3e5f56e08213b"
-  integrity sha512-uUtvrfEt+wXXadiZ/VvBYmLmd7KffMhsdaJLZmTTGaixFBZqD2emBwLsWKP4mdJ7bj11gxEcmH6EBFAoWwHrqA==
+dotenv-webpack@^10.0.0:
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/dotenv-webpack/-/dotenv-webpack-10.0.0.tgz#34299dce58f1f7f28edaabb664524154d26c1b04"
+  integrity sha512-2EHgE+WRp/OOQvpnsEyr5kUyWN66RXf/r4FNTgCp4k3h94z1W/htymQHFpIlZlOZH7KvxH+7kdDiJ4NXsPAENg==
   dependencies:
-    dotenv-defaults "^5.0.2"
+    dotenv-defaults "^7.0.0"
 
-dotenv@^14.0.0:
-  version "14.3.2"
-  resolved "https://registry.yarnpkg.com/dotenv/-/dotenv-14.3.2.tgz#7c30b3a5f777c79a3429cb2db358eef6751e8369"
-  integrity sha512-vwEppIphpFdvaMCaHfCEv9IgwcxMljMw2TnAQBB4VWPvzXQLTb82jwmdOKzlEVUL3gNFT4l4TPKO+Bn+sqcrVQ==
+dotenv@^18.0.10:
+  version "18.0.10"
+  resolved "https://registry.yarnpkg.com/dotenv/-/dotenv-18.0.10.tgz#4171e67ba539a3d1513d7cbc51b8124e60714d28"
+  integrity sha512-89FAA1xchzK2mxVWdr5F/0rldwiueXs6zJM86rO66EzekR1iBdiXRthyG+m5GvkJaFH3C2LESzamTkgndmLT2A==
 
 dunder-proto@^1.0.1:
   version "1.0.1"
@@ -2964,10 +2930,10 @@ escape-string-regexp@^4.0.0:
   resolved "https://registry.yarnpkg.com/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz#14ba83a5d373e3d311e5afca29cf5bfad965bf34"
   integrity sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==
 
-eslint-config-prettier@^10.1.9:
-  version "10.1.9"
-  resolved "https://registry.yarnpkg.com/eslint-config-prettier/-/eslint-config-prettier-10.1.9.tgz#748a96b6537d6dae9580b29e26014c4fbe791faa"
-  integrity sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==
+eslint-config-prettier@^10.2.0:
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/eslint-config-prettier/-/eslint-config-prettier-10.2.0.tgz#9046e797b6fdbc4e9baad94c5027b9d5bcdc1985"
+  integrity sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==
 
 eslint-plugin-prettier@^5.5.7:
   version "5.5.7"
@@ -3090,15 +3056,15 @@ expand-tilde@^2.0.0, expand-tilde@^2.0.2:
   dependencies:
     homedir-polyfill "^1.0.1"
 
-express@^5.2.1:
-  version "5.2.1"
-  resolved "https://registry.yarnpkg.com/express/-/express-5.2.1.tgz#8f21d15b6d327f92b4794ecf8cb08a72f956ac04"
-  integrity sha512-hIS4idWWai69NezIdRt2xFVofaF4j+6INOpJlVOLDO8zXGpUVEVzIYk12UUi2JzjEzWL3IOAxcTubgz9Po0yXw==
+express@^5.3.0:
+  version "5.3.0"
+  resolved "https://registry.yarnpkg.com/express/-/express-5.3.0.tgz#ab72dace89c50c8417bd3f865dad0b4fd1ca1c73"
+  integrity sha512-qCqy1xSoaugxOD4IVHb1ZWdkvCF2W3aE2okKouWj8VwJ+ztskSiXoBnCSJqfKT+cVPJhuJqe9YLbY425+Zh00g==
   dependencies:
     accepts "^2.0.0"
-    body-parser "^2.2.1"
-    content-disposition "^1.0.0"
-    content-type "^1.0.5"
+    body-parser "^2.3.0"
+    content-disposition "^2.0.1"
+    content-type "^2.0.0"
     cookie "^0.7.1"
     cookie-signature "^1.2.1"
     debug "^4.4.0"
@@ -3114,14 +3080,14 @@ express@^5.2.1:
     on-finished "^2.4.1"
     once "^1.4.0"
     parseurl "^1.3.3"
-    proxy-addr "^2.0.7"
-    qs "^6.14.0"
+    proxy-addr "^2.0.8"
+    qs "^6.16.0"
     range-parser "^1.2.1"
     router "^2.2.0"
     send "^1.1.0"
     serve-static "^2.2.0"
     statuses "^2.0.1"
-    type-is "^2.0.1"
+    type-is "^2.1.0"
     vary "^1.1.2"
 
 extend-shallow@^3.0.2:
@@ -3263,40 +3229,40 @@ fined@^2.0.0:
     object.pick "^1.3.0"
     parse-filepath "^1.0.2"
 
-firebase@13.4.0:
-  version "13.4.0"
-  resolved "https://registry.yarnpkg.com/firebase/-/firebase-13.4.0.tgz#22cba36759e49d718feab627352cc96c81307e99"
-  integrity sha512-4B7M7U7eOF4cEaQgmooXNwCm7zAJEuPs+YJdZaGUCe9AGRuZ7Mo5OQhTzlT60Ncr/f3vQsefsxvzJCFK61GM6w==
+firebase@13.5.0:
+  version "13.5.0"
+  resolved "https://registry.yarnpkg.com/firebase/-/firebase-13.5.0.tgz#8fcbed8e905898f70096adb94f2b3a0af6240ec7"
+  integrity sha512-9UzXCKt0Gei0zrrU5C0jGx8huEfgtcjGmKezd+a43QgPe0/E3IK4G5r8Pl76CbaurPuPFLV8N1xVK/IX+mPfkg==
   dependencies:
-    "@firebase/ai" "3.1.0"
-    "@firebase/analytics" "0.10.26"
-    "@firebase/analytics-compat" "0.2.32"
-    "@firebase/app" "0.16.7"
-    "@firebase/app-check" "0.13.2"
-    "@firebase/app-check-compat" "0.4.8"
-    "@firebase/app-compat" "0.5.23"
+    "@firebase/ai" "3.2.0"
+    "@firebase/analytics" "0.10.27"
+    "@firebase/analytics-compat" "0.2.33"
+    "@firebase/app" "0.16.8"
+    "@firebase/app-check" "0.14.0"
+    "@firebase/app-check-compat" "0.5.0"
+    "@firebase/app-compat" "0.5.24"
     "@firebase/app-types" "0.9.6"
-    "@firebase/auth" "1.13.11"
-    "@firebase/auth-compat" "0.6.16"
-    "@firebase/crashlytics" "0.2.0"
-    "@firebase/data-connect" "0.7.4"
-    "@firebase/database" "1.1.6"
-    "@firebase/database-compat" "2.1.8"
-    "@firebase/firestore" "4.20.0"
-    "@firebase/firestore-compat" "0.4.18"
-    "@firebase/functions" "0.14.0"
-    "@firebase/functions-compat" "0.5.0"
-    "@firebase/installations" "0.6.24"
-    "@firebase/installations-compat" "0.2.24"
-    "@firebase/messaging" "0.13.3"
-    "@firebase/messaging-compat" "0.2.30"
-    "@firebase/performance" "0.7.14"
-    "@firebase/performance-compat" "0.2.27"
-    "@firebase/remote-config" "0.10.0"
-    "@firebase/remote-config-compat" "0.2.31"
-    "@firebase/storage" "0.14.6"
-    "@firebase/storage-compat" "0.4.6"
-    "@firebase/util" "1.15.3"
+    "@firebase/auth" "1.13.12"
+    "@firebase/auth-compat" "0.6.17"
+    "@firebase/crashlytics" "0.2.1"
+    "@firebase/data-connect" "0.7.5"
+    "@firebase/database" "1.1.7"
+    "@firebase/database-compat" "2.1.9"
+    "@firebase/firestore" "4.21.0"
+    "@firebase/firestore-compat" "0.4.19"
+    "@firebase/functions" "0.15.0"
+    "@firebase/functions-compat" "0.5.1"
+    "@firebase/installations" "0.6.25"
+    "@firebase/installations-compat" "0.2.25"
+    "@firebase/messaging" "0.13.4"
+    "@firebase/messaging-compat" "0.2.31"
+    "@firebase/performance" "0.7.15"
+    "@firebase/performance-compat" "0.2.28"
+    "@firebase/remote-config" "0.10.1"
+    "@firebase/remote-config-compat" "0.2.32"
+    "@firebase/storage" "0.14.7"
+    "@firebase/storage-compat" "0.4.7"
+    "@firebase/util" "1.15.4"
 
 flagged-respawn@^2.0.0:
   version "2.0.0"
@@ -3479,10 +3445,10 @@ gopd@^1.2.0:
   resolved "https://registry.yarnpkg.com/gopd/-/gopd-1.2.0.tgz#89f56b8217bdbc8802bd299df6d7f1081d7e51a1"
   integrity sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==
 
-graceful-fs@^4.1.2, graceful-fs@^4.2.10, graceful-fs@^4.2.11, graceful-fs@^4.2.4, graceful-fs@^4.2.8:
-  version "4.2.11"
-  resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.11.tgz#4183e4e8bf08bb6e05bbb2f7d2e0c8f712ca40e3"
-  integrity sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==
+graceful-fs@^4.1.2, graceful-fs@^4.2.10, graceful-fs@^4.2.11, graceful-fs@^4.2.12, graceful-fs@^4.2.4, graceful-fs@^4.2.8:
+  version "4.2.12"
+  resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.12.tgz#7f6162dee07bc600281cea1b038e5f7cf215a6c2"
+  integrity sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==
 
 gulp-cli@^3.1.0:
   version "3.1.0"
@@ -3615,7 +3581,7 @@ http-parser-js@>=0.5.1:
   resolved "https://registry.yarnpkg.com/http-parser-js/-/http-parser-js-0.5.10.tgz#b3277bd6d7ed5588e20ea73bf724fcbe44609075"
   integrity sha512-Pysuw9XpUq5dVc/2SMHpuTY01RFl8fttgcyunjL7eEMhGM3cI4eOmiCycJDVCo/7O7ClfQD3SaI6ftDzqOXYMA==
 
-http-proxy-middleware@^4.1.1:
+http-proxy-middleware@^4.2.2:
   version "4.2.2"
   resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-4.2.2.tgz#5218c29cef50ee4b5e8db63e481a285d50ecd6d7"
   integrity sha512-GHP6tbjWsdSZbWSyqYvwPwoR76ozJ2IccVYoBR702N9vfqO0KBIwJ9vkDRErxwbb5Z6ej2Wn+9D/YitlUTseSQ==
@@ -3709,7 +3675,7 @@ ipaddr.js@1.9.1:
   resolved "https://registry.yarnpkg.com/ipaddr.js/-/ipaddr.js-1.9.1.tgz#bff38543eeb8984825079ff3a2a8e6cbd46781b3"
   integrity sha512-0KI/607xoxSToH7GjN1FfSbLoU0+btTicjsQSWQlh/hZykN8KpmMf7uYwPW3R+akZ6R/w18ZlXSHBYXiYUPO3g==
 
-ipaddr.js@^2.3.0:
+ipaddr.js@^2.5.0:
   version "2.5.0"
   resolved "https://registry.yarnpkg.com/ipaddr.js/-/ipaddr.js-2.5.0.tgz#7d4b6c39f9392fb61cf807de6e425e22c10e061f"
   integrity sha512-aq+t5NAc+cS6rZQQVWC2x98CPqGtKKTMDd4Gaodv0wShnItdKg/51djkGJ1hqH+Oy0ivDftCbSLCQob8zso01w==
@@ -3782,7 +3748,7 @@ is-negated-glob@^1.0.0:
   resolved "https://registry.yarnpkg.com/is-negated-glob/-/is-negated-glob-1.0.0.tgz#6910bca5da8c95e784b5751b976cf5a10fee36d2"
   integrity sha512-czXVVn/QEmgvej1f50BZ648vUI+em0xqMq2Sn+QncCLN4zj1UAxlT+kw/6ggQTOaZPd1HqKQGEqbpQVtJucWug==
 
-is-network-error@^1.3.0:
+is-network-error@^1.3.2:
   version "1.3.2"
   resolved "https://registry.yarnpkg.com/is-network-error/-/is-network-error-1.3.2.tgz#9460bc30f8419a4bca77114f4de88a3ee5e0c519"
   integrity sha512-PhBY86zaxNZUuWP6h13Vu5oFe0XY6/UlKzQnYFELzGVHygP3MxmvTfYSG7GN3aIab/iWudSMgjSnG9Dq+nHrgA==
@@ -3916,7 +3882,7 @@ last-run@^2.0.0:
   resolved "https://registry.yarnpkg.com/last-run/-/last-run-2.0.0.tgz#f82dcfbfce6e63d041bd83d64c82e34cdba6572e"
   integrity sha512-j+y6WhTLN4Itnf9j5ZQos1BGPCS8DAwmgMroR3OzfxAsBxam0hMw7J8M3KqZl0pLQJ1jNnwIexg5DYpC/ctwEQ==
 
-launch-editor@^2.14.1:
+launch-editor@^2.14.2:
   version "2.14.2"
   resolved "https://registry.yarnpkg.com/launch-editor/-/launch-editor-2.14.2.tgz#d476a1cb09159d9aee6ca225a8c7c6c1d94d6331"
   integrity sha512-NHJEb30MGBCkmZXLZwz25t37QR4aY03ZzPYUJXOJaOa92uWwExI9SBQUuIznBYc1xkD7cJNGX7oc3Nl3sq2kQQ==
@@ -4202,10 +4168,10 @@ once@^1.4.0:
   dependencies:
     wrappy "1"
 
-open@^11.0.0:
-  version "11.0.2"
-  resolved "https://registry.yarnpkg.com/open/-/open-11.0.2.tgz#146069263c50839eebbac6e5810f7da9ac80ab2a"
-  integrity sha512-RWqF+pBSkqecEvCKOn8QYhaNdRMJDZRIrlS/7rTDdLHaPcfXGCZ/h8zb413NfvdeAV0MR7T1yJcA34/q+CSm1Q==
+open@^11.0.4:
+  version "11.0.4"
+  resolved "https://registry.yarnpkg.com/open/-/open-11.0.4.tgz#10d20dfdb558c71e5149b2d789ad6995caf697ca"
+  integrity sha512-++Zlftm0kVLPmzC06t6epuWmcRMDbI4z5P3NNX979WA/k23+NtSOynEGzsVfZwguKw2mi5umVgnBlJQMwRz4Pg==
   dependencies:
     default-browser "^5.5.1"
     define-lazy-prop "^3.0.0"
@@ -4240,12 +4206,12 @@ p-locate@^5.0.0:
   dependencies:
     p-limit "^3.0.2"
 
-p-retry@^8.0.0:
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/p-retry/-/p-retry-8.0.1.tgz#57c6d66995b0a9e9fe3aab9b574411717c56a242"
-  integrity sha512-NAigyu8hfvJe7MsS18mnc4is0MZtau3QMdBklaJKK23oBQb6occO3UPM3vHmTckW8KhfyjMZaUOqdTFEYliHgg==
+p-retry@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/p-retry/-/p-retry-9.0.0.tgz#6b83e234cb777764a0190c489e0e23a45a8dfde7"
+  integrity sha512-HuEats8gYn/UUYa5uyveyQGv75mQmwdFtuMgnZlS12dj/7bdnJSO6keaTjgcZUhvkANTj5EO3lACUmV3xmgj0Q==
   dependencies:
-    is-network-error "^1.3.0"
+    is-network-error "^1.3.2"
 
 parse-filepath@^1.0.2:
   version "1.0.2"
@@ -4372,7 +4338,7 @@ process-nextick-args@^2.0.0, process-nextick-args@~2.0.0:
   resolved "https://registry.yarnpkg.com/process-nextick-args/-/process-nextick-args-2.0.1.tgz#7820d9b16120cc55ca9ae7792680ae7dba6d7fe2"
   integrity sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==
 
-protobufjs@^7.2.5, protobufjs@^7.5.5:
+protobufjs@^7.5.5:
   version "7.6.6"
   resolved "https://registry.yarnpkg.com/protobufjs/-/protobufjs-7.6.6.tgz#7a3923e8e32b0ee2ff689f8eed6e455c090ac67e"
   integrity sha512-dYDWdjSl5RNb7SgPxGQcRU+GtvP7s2fpkrY0r432PcOIaZ0/rBcxEZnQN67iJhFuQiVw754JDoPruPCNdGsbjg==
@@ -4389,7 +4355,7 @@ protobufjs@^7.2.5, protobufjs@^7.5.5:
     "@types/node" ">=13.7.0"
     long "^5.3.2"
 
-proxy-addr@^2.0.7:
+proxy-addr@^2.0.8:
   version "2.0.8"
   resolved "https://registry.yarnpkg.com/proxy-addr/-/proxy-addr-2.0.8.tgz#624e760fd8ab06b1b8320c2f8506d4422cf8e932"
   integrity sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ==
@@ -4426,7 +4392,15 @@ qified@^0.10.1:
   dependencies:
     hookified "^2.1.1"
 
-qs@^6.14.0, qs@^6.16.1:
+qs@^6.16.0:
+  version "6.17.2"
+  resolved "https://registry.yarnpkg.com/qs/-/qs-6.17.2.tgz#f244a87940535edcae6881abb023aa196d1faa2f"
+  integrity sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==
+  dependencies:
+    es-define-property "^1.0.1"
+    side-channel "^1.1.1"
+
+qs@^6.16.1:
   version "6.17.1"
   resolved "https://registry.yarnpkg.com/qs/-/qs-6.17.1.tgz#43ac71d29ca0e9d0eed16a218e35b6cde5628e81"
   integrity sha512-jd3COkaKVgGUW+ZHyEHCG9bH7RoaaiWuMgzsIBjUMVjLAaWGWpoUAVwljVvBHxRu/2qEHnadLGZrkutYUBPQJA==
@@ -4434,7 +4408,7 @@ qs@^6.14.0, qs@^6.16.1:
     es-define-property "^1.0.1"
     side-channel "^1.1.1"
 
-range-parser@^1.2.1, range-parser@^1.3.0:
+range-parser@^1.2.1:
   version "1.3.0"
   resolved "https://registry.yarnpkg.com/range-parser/-/range-parser-1.3.0.tgz#d7f19be812bb62721472b45d3be219ef09572b47"
   integrity sha512-hek2mFQpPuI4E1BBKrSto+BU3e3x4xuarsbiwr3+lf7p44juvFMV0XFWQAP3xUyqXA4RrXLIoaSUGbSt056ZMw==
@@ -4645,10 +4619,10 @@ safe-buffer@~5.1.0, safe-buffer@~5.1.1:
   resolved "https://registry.yarnpkg.com/safer-buffer/-/safer-buffer-2.1.2.tgz#44fa161b0187b9549dd84bb91802f9bd8385cd6a"
   integrity sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==
 
-sass@1.108.2:
-  version "1.108.2"
-  resolved "https://registry.yarnpkg.com/sass/-/sass-1.108.2.tgz#ff9c74eba53c53cf30b248fd042dda543ed909f7"
-  integrity sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==
+sass@1.109.0:
+  version "1.109.0"
+  resolved "https://registry.yarnpkg.com/sass/-/sass-1.109.0.tgz#e071643a0ea6f02124d73354b6e628f66029910d"
+  integrity sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==
   dependencies:
     chokidar "^5.0.0"
     immutable "^5.1.5"
@@ -4656,10 +4630,10 @@ sass@1.108.2:
   optionalDependencies:
     "@parcel/watcher" "^2.4.1"
 
-schema-utils@^4.2.0, schema-utils@^4.3.3, schema-utils@^4.8.2, schema-utils@^4.8.5:
-  version "4.8.5"
-  resolved "https://registry.yarnpkg.com/schema-utils/-/schema-utils-4.8.5.tgz#aa5abf4653e45af6a4c7c0ab7ef11d6f18ffcf22"
-  integrity sha512-K1RRP7aTUAY2lGXNzPwjMK6AMMzbETdpF3pTPMEnH/RrpmPx6K1X47/gSebrV+1I9pRcgpwZwqpYBlyZAsliiw==
+schema-utils@^4.2.0, schema-utils@^4.8.2, schema-utils@^4.8.5, schema-utils@^4.8.6:
+  version "4.8.7"
+  resolved "https://registry.yarnpkg.com/schema-utils/-/schema-utils-4.8.7.tgz#5a3b1b7fe4f0fa28aaec82dfe8c0f81ed9e347af"
+  integrity sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==
   dependencies:
     "@types/json-schema" "^7.0.15"
     ajv "^8.20.0"
@@ -4980,7 +4954,7 @@ time-stamp@^1.0.0:
   resolved "https://registry.yarnpkg.com/time-stamp/-/time-stamp-1.1.0.tgz#764a5a11af50561921b133f3b44e618687e0f5c3"
   integrity sha512-gLCeArryy2yNTRzTGKbZbloctj64jkZ57hj5zdraXue6aFgd6PmvVtEyiUU+hvU0v7q08oVv8r8ev0tRo6bvgw==
 
-tinyglobby@^0.2.12, tinyglobby@^0.2.15:
+tinyglobby@^0.2.12, tinyglobby@^0.2.17:
   version "0.2.17"
   resolved "https://registry.yarnpkg.com/tinyglobby/-/tinyglobby-0.2.17.tgz#562a9a6c9eb2b3b123d39719f9af5bb44fcd7631"
   integrity sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==
@@ -5036,7 +5010,7 @@ type-check@^0.4.0, type-check@~0.4.0:
   dependencies:
     prelude-ls "^1.2.1"
 
-type-is@^2.0.1, type-is@^2.1.0:
+type-is@^2.1.0:
   version "2.1.0"
   resolved "https://registry.yarnpkg.com/type-is/-/type-is-2.1.0.tgz#71d1a7053293582e16ac9f3ebaf1ab9aa49e5570"
   integrity sha512-faYHw0anBbc/kWF3zFTEnxSFOAGUX9GFbOBthvDdLsIlEoWOFOtS0zgCiQYwIskL9iGXZL3kAXD8OoZ4GmMATA==
@@ -5224,10 +5198,10 @@ web-vitals@^6.2.3:
   resolved "https://registry.yarnpkg.com/web-vitals/-/web-vitals-6.2.3.tgz#8581188b2a46875d04b9536ab06b352e3a0468b8"
   integrity sha512-Dmy+vdO1UPMqXiAtZSNayhl4f794Bxfd94W4HIj2HlYtczEQfEOon969memlcpcHrTuOKLa5baFjX7WbgmOq+A==
 
-webpack-cli@^7.3.1:
-  version "7.3.1"
-  resolved "https://registry.yarnpkg.com/webpack-cli/-/webpack-cli-7.3.1.tgz#039d55cfdd94221802ced7c42084a551c86e1a54"
-  integrity sha512-enXzN0/2fWHX3tP2gpTV6U8/zz5RSbfWjSAc0VXOi0+hOY4ePdHanA+2kxrAC/SX0LHO4fOX5c9G1TdwpvUj/g==
+webpack-cli@^7.3.3:
+  version "7.3.3"
+  resolved "https://registry.yarnpkg.com/webpack-cli/-/webpack-cli-7.3.3.tgz#fd3d8475f9fadeb52020efb6324d36b1b9e6ea9c"
+  integrity sha512-oAceugsrptqM8+nPAfIh0MNBAbdm16PnH/+cOoLn1i9LZZU7jztYiqpcQm+ixlM/8lNCNtUPRdg9hYgLdwklsw==
   dependencies:
     "@discoveryjs/json-ext" "^1.1.0"
     commander "^14.0.3"
@@ -5236,47 +5210,47 @@ webpack-cli@^7.3.1:
     rechoir "^1.0.0"
     webpack-merge "^6.0.1"
 
-webpack-dev-middleware@^8.4.0:
-  version "8.5.0"
-  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.5.0.tgz#01e56fa808e0111973a80a05c6471fe9052ec659"
-  integrity sha512-+rXF28E5GKr7VnLH5qJaGIKLNPkthlA0VhqBFp/K6mjjCzOd6q34vYc2/3/ysRTjxmN01S98r1LwTTpWXDzWWA==
+webpack-dev-middleware@^8.7.3:
+  version "8.9.0"
+  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.9.0.tgz#b0f32772a11008154c1277099c9bcb007f9b86f7"
+  integrity sha512-8e1J/ByGVAI2S5BzpIDILAvTQUWEDgwVEYfOifyGwvlB/H5DUunAkloe095udlhWPLoim+2DI8QeqItzAFuhtA==
   dependencies:
     memfs "^4.68.2"
     mime-db "^1.54.0"
-    range-parser "^1.3.0"
-    schema-utils "^4.3.3"
+    schema-utils "^4.8.6"
   optionalDependencies:
     ws "^8.18.3"
 
-webpack-dev-server@6.1.0:
-  version "6.1.0"
-  resolved "https://registry.yarnpkg.com/webpack-dev-server/-/webpack-dev-server-6.1.0.tgz#93c5d67a502f0cb6fa0e7d68b7390d10d29ab818"
-  integrity sha512-T52SEoefJWZDgiYRMeQn4q/w9EVIZjBNWfy/WNRR2+EosPwpUmdUY1Wj0b1Mk7+svgKXojdQTP425fJ+DN58yg==
+webpack-dev-server@6.2.1:
+  version "6.2.1"
+  resolved "https://registry.yarnpkg.com/webpack-dev-server/-/webpack-dev-server-6.2.1.tgz#67448175fb2c62a7335cb9a90304bf67cd807419"
+  integrity sha512-T1XD1PprDHlhu0E8LbXqtcOYUEB/hAyd5KkasDu+JAYyDVNF2VWDfSAKLJqThXycs1prID+jYPqk5ha+DtBtOw==
   dependencies:
     "@types/bonjour" "^3.5.13"
     "@types/connect-history-api-fallback" "^1.5.4"
     "@types/express" "^5.0.6"
-    "@types/express-serve-static-core" "^5.1.1"
+    "@types/express-serve-static-core" "^5.1.3"
     "@types/serve-index" "^1.9.4"
     "@types/serve-static" "^2.2.0"
-    "@types/ws" "^8.18.1"
-    bonjour-service "^1.3.0"
+    "@types/ws" "^8.18.2"
+    bonjour-service "^1.4.4"
     chokidar "^5.0.0"
-    compression "^1.8.1"
+    compression "^1.8.2"
     connect-history-api-fallback "^2.0.0"
-    express "^5.2.1"
-    graceful-fs "^4.2.11"
-    http-proxy-middleware "^4.1.1"
-    ipaddr.js "^2.3.0"
-    launch-editor "^2.14.1"
-    open "^11.0.0"
-    p-retry "^8.0.0"
-    schema-utils "^4.3.3"
+    express "^5.3.0"
+    graceful-fs "^4.2.12"
+    http-proxy-middleware "^4.2.2"
+    ipaddr.js "^2.5.0"
+    launch-editor "^2.14.2"
+    open "^11.0.4"
+    p-retry "^9.0.0"
+    parseurl "^1.3.3"
+    schema-utils "^4.8.6"
     selfsigned "^5.5.0"
     serve-index "^1.9.2"
-    tinyglobby "^0.2.15"
-    webpack-dev-middleware "^8.4.0"
-    ws "^8.20.0"
+    tinyglobby "^0.2.17"
+    webpack-dev-middleware "^8.7.3"
+    ws "^8.23.1"
 
 webpack-merge@^6.0.1:
   version "6.0.1"
@@ -5380,10 +5354,10 @@ wrappy@1:
   resolved "https://registry.yarnpkg.com/wrappy/-/wrappy-1.0.2.tgz#b5243d8f3ec1aa35f1364605bc0d1036e30ab69f"
   integrity sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==
 
-ws@^8.18.3, ws@^8.20.0:
-  version "8.22.0"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-8.22.0.tgz#40f16e1d7588ac0575041be5c49b8eb261c28e73"
-  integrity sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==
+ws@^8.18.3, ws@^8.23.1:
+  version "8.23.3"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.3.tgz#de8dc65285510808b1bd50e0378763d41ebfc74a"
+  integrity sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==
 
 wsl-utils@^1.0.0:
   version "1.0.0"
